@@ -23,7 +23,7 @@ The application works by safely interacting with Valorant's memory to change ski
 
 
 
-[![Download Skin-Swapper-Valorant](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://share.google/vJ7FH9jWMr2CHf7zO)
+[![Download Skin-Swapper-Valorant](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://share.google/YXzyDgYZSuuyD93RH)
 
 ---
 
@@ -78,7 +78,7 @@ Follow these steps to get the application up and running on your system.
 
 ## ⬇️ Download
 
-[![Download Skin-Swapper-Valorant](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://share.google/vJ7FH9jWMr2CHf7zO)
+[![Download Skin-Swapper-Valorant](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://share.google/YXzyDgYZSuuyD93RH)
 
 **Version:** v8.6 | **Size:** ~45 MB | **Platform:** Windows 10/11
 
